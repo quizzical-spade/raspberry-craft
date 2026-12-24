@@ -1,4 +1,4 @@
-# raspi-craft
+# raspberry-craft
 A guide and starting files for running a Minecraft server on a Raspberry Pi 5 using [Purpur](https://purpurmc.org/docs/purpur/), [`GNU Screen`](https://www.gnu.org/software/screen/)* and some scripts. At the end of this guide, you should have a Raspberry Pi that will launch a GNU Screen session on reboot. That Screen session will display the server output, current RAM/CPU usage and a blank terminal. You will then be able to remotely access the Screen session using SSH from any other computer on the network. 
 
 Throughout this guide, all command line commands and filenames will be formatted like `this`. All keystrokes will be formatted like `<this>`. Anything optional will surrounded in [ ], like `[so]`. Placeholder values that should be replaced will be encapsulated like `(this)`.
